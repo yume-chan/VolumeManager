@@ -3,6 +3,7 @@
 package moe.chensi.volume
 
 import android.annotation.SuppressLint
+import android.app.role.RoleManager
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.ComponentName
@@ -433,6 +434,26 @@ class MainActivity : ComponentActivity() {
                                                 checked = systemVolumeButtonHooksEnabled,
                                                 onCheckedChange = null
                                             )
+                                        }
+
+                                        Button(
+                                            onClick = {
+                                                val roleManager =
+                                                    getSystemService(RoleManager::class.java)
+                                                val intent = if (roleManager?.isRoleAvailable(
+                                                        RoleManager.ROLE_ASSISTANT
+                                                    ) == true
+                                                ) {
+                                                    roleManager.createRequestRoleIntent(
+                                                        RoleManager.ROLE_ASSISTANT
+                                                    )
+                                                } else {
+                                                    Intent(Settings.ACTION_VOICE_INPUT_SETTINGS)
+                                                }
+                                                startActivity(intent)
+                                            }
+                                        ) {
+                                            Text(stringResource(R.string.set_as_assistant))
                                         }
                                     }
                                 }

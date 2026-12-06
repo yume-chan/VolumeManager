@@ -7,6 +7,7 @@
     <string name="floating_button_expand">Expand volume manager button</string>
     <string name="floating_button_open">Open volume manager</string>
     <string name="system_volume_button_hooks_toggle">Enable system-wide volume button hooks</string>
+    <string name="set_as_assistant">Set as assistant app</string>
     <string name="foreground_notification_channel_name">Background service</string>
     <string name="foreground_notification_channel_description">Keeps AppVolMgr available while running in the background.</string>
     <string name="foreground_notification_title">AppVolMgr is running</string>

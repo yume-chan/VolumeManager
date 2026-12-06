@@ -42,7 +42,12 @@
             android:exported="true"
             android:noHistory="true"
             android:taskAffinity=""
-            android:theme="@style/Theme.VolumeManager.Popup" />
+            android:theme="@style/Theme.VolumeManager.Popup">
+            <intent-filter>
+                <action android:name="android.intent.action.ASSIST" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
 
         <service
             android:name=".QuickSettingsTileService"
