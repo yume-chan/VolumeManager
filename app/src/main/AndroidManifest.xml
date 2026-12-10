@@ -10,7 +10,8 @@
         android:name="android.permission.WRITE_SECURE_SETTINGS"
         tools:ignore="ProtectedPermissions" />
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE"
         tools:ignore="ForegroundServicesPolicy" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
@@ -49,8 +50,8 @@
             android:exported="true"
             android:icon="@mipmap/ic_launcher"
             android:label="@string/quick_settings_tile"
-            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
-            android:settingsActivity=".MainActivity"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:settingsActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>

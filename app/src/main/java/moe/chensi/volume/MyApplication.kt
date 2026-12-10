@@ -14,7 +14,7 @@ import rikka.shizuku.ShizukuProvider
 
 class MyApplication : Application() {
     companion object {
-        const val MIN_FLOATING_BUTTON_SIZE_DP = 40
+        const val MIN_FLOATING_BUTTON_SIZE_DP = 20
         const val MAX_FLOATING_BUTTON_SIZE_DP = 96
         const val DEFAULT_FLOATING_BUTTON_SIZE_DP = 56
         const val FLOATING_BUTTON_SIZE_STEP_DP = 4

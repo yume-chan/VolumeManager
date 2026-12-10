@@ -13,8 +13,6 @@ Requires Android 13.
 <img width="360" alt="Screenshot" src="https://github.com/user-attachments/assets/7ad75000-a04b-4eba-95d9-1b9bd284d3bd" />
 <img width="360" alt="Screenshot" src="https://github.com/user-attachments/assets/2853d3cc-1fef-4b5f-8e3d-50fef1aee3c3" />
 
-(Screenshot from beta version, download available from action artifacts)
-
 ## Download
 
 Latest development version can be downloaded from [action artifacts](https://github.com/yume-chan/VolumeManager/actions/workflows/build.yml?query=branch%3Amain).
@@ -38,9 +36,9 @@ This app uses hidden API to directly change each audio stream's volume.
 
 SoundMaster uses MediaProjection API to record audio from each app and apply post-effects.
 
-| Feature                        | Volume Manager  | SoundMaster     |
-| ------------------------------ | --------------- | --------------- |
-| Minimal Android version        | 13              | 10              |
+| Feature                        | Volume Manager | SoundMaster    |
+|--------------------------------|----------------|----------------|
+| Minimal Android version        | 13             | 10             |
 | Control volume of each app     | ✅              | ✅              |
 | Set output device for each app | ❌ <sup>1</sup> | ✅              |
 | Change left-right balance      | ❌ <sup>2</sup> | ✅              |
